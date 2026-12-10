@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 560" role="img" aria-labelledby="title desc">
+  <title id="title">Abstract VexRam hero prism</title>
+  <desc id="desc">A luminous blue and cyan faceted geometric prism, created as decorative website artwork.</desc>
+  <defs>
+    <linearGradient id="top" x1="140" y1="110" x2="450" y2="265" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4DA3FF"/>
+      <stop offset=".52" stop-color="#1677FF"/>
+      <stop offset="1" stop-color="#00D4FF"/>
+    </linearGradient>
+    <linearGradient id="left" x1="125" y1="220" x2="310" y2="472" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1265D6"/>
+      <stop offset="1" stop-color="#073B83"/>
+    </linearGradient>
+    <linearGradient id="right" x1="300" y1="275" x2="485" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#11C3FF"/>
+      <stop offset="1" stop-color="#0870D5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 185 -185 0 305 298)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1677FF" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#1677FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="30" y="12" width="540" height="540" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+  <ellipse cx="305" cy="300" fill="#1677FF" fill-opacity=".26" filter="url(#softGlow)" rx="145" ry="138"/>
+  <circle cx="305" cy="298" r="190" fill="url(#glow)"/>
+  <path d="m300 69 190 109-190 110L110 178 300 69Z" fill="url(#top)" stroke="#77C7FF" stroke-opacity=".65"/>
+  <path d="m110 178 190 110v207L110 385V178Z" fill="url(#left)" stroke="#4299FF" stroke-opacity=".65"/>
+  <path d="m490 178-190 110v207l190-110V178Z" fill="url(#right)" stroke="#5CE2FF" stroke-opacity=".65"/>
+  <path d="m300 69 0 219" stroke="#C1F3FF" stroke-opacity=".55"/>
+  <path d="m110 178 190 110 190-110" fill="none" stroke="#B2EDFF" stroke-opacity=".6"/>
+  <path d="m300 288 0 207" stroke="#7BCFFF" stroke-opacity=".45"/>
+  <path d="m187 180 113 65 113-65" fill="none" stroke="#A8E8FF" stroke-opacity=".48" stroke-width="2"/>
+  <path d="m157 338 143 82 143-82" fill="none" stroke="#39C5FF" stroke-opacity=".38"/>
+  <circle cx="475" cy="136" r="4" fill="#9DEEFF"/>
+  <circle cx="102" cy="330" r="3" fill="#398FFF"/>
+  <circle cx="423" cy="454" r="3" fill="#00D4FF"/>
+</svg>

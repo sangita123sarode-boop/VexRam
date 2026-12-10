@@ -1,0 +1,28 @@
+@keyframes prism-float {
+  0%,100% { transform: translate3d(0,0,0) rotate(-1deg); }
+  50% { transform: translate3d(0,-11px,0) rotate(1deg); }
+}
+@keyframes page-enter {
+  from { opacity: .7; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulse-point {
+  0%,100% { opacity: .65; transform: scale(.85); }
+  50% { opacity: 1; transform: scale(1.22); }
+}
+@keyframes trace-glow {
+  0%,100% { opacity: .45; }
+  50% { opacity: .9; }
+}
+body.is-ready main { animation: page-enter .48s ease both; }
+.visual-point { animation: pulse-point 3.6s ease-in-out infinite; }
+.point-b { animation-delay: .8s; }.point-c { animation-delay: 1.6s; }
+.visual-orbit.orbit-two { animation: trace-glow 6s ease-in-out infinite; }
+html.js-enabled [data-reveal] { opacity: 0; transform: translateY(19px); transition: opacity .65s ease,transform .65s cubic-bezier(.2,.7,.25,1); }
+html.js-enabled [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+.capability-card:nth-child(2),.value-card:nth-child(2) { transition-delay: .08s; }
+.capability-card:nth-child(3),.value-card:nth-child(3) { transition-delay: .16s; }
+@media (prefers-reduced-motion: reduce) {
+  html.js-enabled [data-reveal] { opacity: 1; transform: none; transition: none; }
+  body.is-ready main { animation: none; }
+}

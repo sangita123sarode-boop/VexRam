@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" role="img" aria-labelledby="title desc">
+  <title id="title">VexRam white logo</title>
+  <desc id="desc">A white VexRam symbol and wordmark for dark backgrounds.</desc>
+  <path fill="#FFFFFF" d="M24 28h53l48 84-29 51z"/>
+  <path fill="#FFFFFF" d="M163 28h53l-97 169-27-48z"/>
+  <path fill="#FFFFFF" d="M66 87h51l48 83h-51z"/>
+  <text x="258" y="157" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="700" letter-spacing="-5">VexRam</text>
+</svg>

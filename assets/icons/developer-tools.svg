@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="Connected workflow nodes">
+  <path d="M10 12h10v16H10zM20 20h10M28 17l3 3-3 3" fill="none" stroke="#55A7FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>
+  <circle cx="10" cy="12" r="2.5" fill="#00D4FF"/><circle cx="10" cy="28" r="2.5" fill="#00D4FF"/><circle cx="30" cy="20" r="2.5" fill="#00D4FF"/>
+  <circle cx="20" cy="20" r="18" fill="none" stroke="#00D4FF" stroke-opacity=".35"/>
+</svg>

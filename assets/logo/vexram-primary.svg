@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" role="img" aria-labelledby="title desc">
+  <title id="title">VexRam — official logo</title>
+  <desc id="desc">An angular blue and cyan VexRam monogram beside the VexRam wordmark.</desc>
+  <g transform="translate(0 0)">
+    <path fill="#1677FF" d="M24 28h53l48 84-29 51z"/>
+    <path fill="#00D4FF" d="M163 28h53l-97 169-27-48z"/>
+    <path fill="#1677FF" d="M66 87h51l48 83h-51z"/>
+  </g>
+  <text x="258" y="157" fill="#071426" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="700" letter-spacing="-5">VexRam</text>
+</svg>
